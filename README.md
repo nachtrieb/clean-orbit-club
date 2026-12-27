@@ -2,7 +2,7 @@
 
 **Read it here: https://nachtrieb.github.io/clean-orbit-club/**
 
-Also in [中文](https://nachtrieb.github.io/clean-orbit-club/zh.html), [日本語](https://nachtrieb.github.io/clean-orbit-club/ja.html), [Русский](https://nachtrieb.github.io/clean-orbit-club/ru.html), [Français](https://nachtrieb.github.io/clean-orbit-club/fr.html), [हिन्दी](https://nachtrieb.github.io/clean-orbit-club/hi.html). Claude translated these and no native speaker has checked them yet. The English page counts. Corrections are welcome.
+Translations into Chinese, Japanese, Russian, French and Hindi are paused while the English is still changing. Corrections are welcome.
 
 Almost 3,000 dead satellites and used rocket stages circle in low Earth orbit. Removing one costs somebody something, and everybody in orbit gains. This is a draft of a non-profit club that would share that cost: it would list the derelicts, ask their owners for permission, collect the money, and pay for proven removals.
 
