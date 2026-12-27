@@ -2,6 +2,8 @@
 
 **Read it here: https://nachtrieb.github.io/clean-orbit-club/**
 
+Also in [中文](https://nachtrieb.github.io/clean-orbit-club/zh.html), [日本語](https://nachtrieb.github.io/clean-orbit-club/ja.html), [Русский](https://nachtrieb.github.io/clean-orbit-club/ru.html), [Français](https://nachtrieb.github.io/clean-orbit-club/fr.html), [हिन्दी](https://nachtrieb.github.io/clean-orbit-club/hi.html). Claude translated these and no native speaker has checked them yet. The English page counts. Corrections are welcome.
+
 Almost 3,000 dead satellites and used rocket stages circle in low Earth orbit. Removing one costs somebody something, and everybody in orbit gains. This is a draft of a non-profit club that would share that cost: it would list the derelicts, ask their owners for permission, collect the money, and pay for proven removals.
 
 **The club does not exist.** Nobody named on the site has joined or agreed to anything. The stages, firms and countries on the bidding page are fictional. This is not an offer and not legal advice.
@@ -26,4 +28,4 @@ Please [open an issue](https://github.com/nachtrieb/clean-orbit-club/issues). Sh
 - Coastlines: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 - Everything else is linked on the page where it is used.
 
-The page is one file, `index.html`. To read it offline, download it and open it in a browser. Written with Claude.
+Each language is one file; English is `index.html`. To read one offline, download it and open it in a browser. Written with Claude.
